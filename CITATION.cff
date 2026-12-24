@@ -39,3 +39,14 @@ references:
         affiliation: Daido University
     doi: "10.5281/zenodo.23413640"
     license: CC-BY-4.0
+  - type: data
+    title: "Iterative Solver Benchmark for High-Frequency Electromagnetic Finite Element Analysis — Core Tier, Version 1.0"
+    authors:
+      - family-names: Ogino
+        given-names: Masao
+        affiliation: Daido University
+    publisher:
+      name: "The Japan Society for Computational Engineering and Science (J-STAGE Data)"
+    year: 2026
+    doi: "10.60214/data.jsces.35315053.v1"
+    license: CC-BY-4.0

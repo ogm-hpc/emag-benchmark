@@ -14,6 +14,8 @@ solutions are released as data (below).
 - Solver version: **1.0** (`PCB_SOLVER_VERSION` in `freefem/pcb/maxwell_pcb_solver.edp`).
 - Data (all 112 sets: meshes, matrices, right-hand sides, reference solutions, baseline runs):
   Zenodo, <https://doi.org/10.5281/zenodo.23413640> (CC BY 4.0).
+- Data (the 13 Core sets, the same files, a fixed copy of version 1.0): J-STAGE Data,
+  <https://doi.org/10.60214/data.jsces.35315053.v1> (CC BY 4.0).
 - Paper (in Japanese, with an English abstract): M. Ogino, *Construction of an Iterative Solver
   Benchmark for High-Frequency Electromagnetic Finite Element Analysis: Canonical Problems and
   Printed Circuit Boards*, Transactions of JSCES, Paper No. 20260012, 2026,
@@ -149,9 +151,9 @@ in the Challenge tier.
 
 ## Citation
 
-See [CITATION.cff](CITATION.cff). Please cite the paper and the data set (Zenodo DOI above).
+See [CITATION.cff](CITATION.cff). Please cite the paper and the data set (Zenodo DOI above; for the Core sets alone, the J-STAGE Data DOI).
 
 ## License
 
-The code is released under the MIT License (see [LICENSE](LICENSE)). The data on Zenodo are
-released under CC BY 4.0. FreeFEM (LGPL), PETSc (BSD) and Gmsh (GPL) are not included.
+The code is released under the MIT License (see [LICENSE](LICENSE)). The data on Zenodo and
+J-STAGE Data are released under CC BY 4.0. FreeFEM (LGPL), PETSc (BSD) and Gmsh (GPL) are not included.
